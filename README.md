@@ -86,6 +86,7 @@ REFS:
 		- 74LVC244 -> one-way 8-bit buffer, 5V |-> 3.3V
 		- 74LVC245 -> bidirectional 8-bit buffer, 5V <-> 3.3V
 	PINs:
+		- 2x30 (2.53mm) Card Edge Connectors
 		- 2x50 (2.53mm) Card Edge Connectors
 	RTC:
 		- DS3231 | DS1307 -> I2C, battery-backed, SQW output

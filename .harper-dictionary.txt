@@ -9,6 +9,7 @@ RBT
 S
 SPI
 SYSRAM
+SYSROM
 Tilemaps
 VDP
 bpp

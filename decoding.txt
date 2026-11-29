@@ -1,0 +1,16 @@
+;=========
+; DECODER
+;=========
+
+IS_SYS = ~A23
+BLOCK  = A[22:20] ; Divided in 1MB blocks
+SUBBLOCK = A[19:17]
+
+IF IS_SYS and BLOCK==000
+  SYSRAM_CS = SUBBLOCK==00x
+  MMIO_CS   = SUBBLOCK==11x
+  BERR      = SUBBLOCK==01x or SUBBLOCK==10x
+ELIF IS_SYS and (BLOCK==001 or BLOCK==01x or BLOCK==100)
+  EXRAM_CS  = 1
+ELIF IS_SYS and BLOCK==111
+  ROM_CS    = A[18] and A[19]

@@ -233,7 +233,7 @@ $\left[O_X \; O_Y \right] \rightarrow \text{Object's origin position}$
 
 ## VDP MMIO Registers
 
-> VDP_MMIO: 0x0e'0000
+> VDP_MMIO: 0x0a'0000
 
 ```asm
 ;=========================
